@@ -7,25 +7,18 @@ X-WR-CALNAME:iCal週間天気予報(福島)
 X-WR-CALDESC:気象庁が配信する週間天気予報のiCalフォーマット
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:masuipeo/forecast/ical/fukushima/20261207
-DESCRIPTION:天気はくもり時々雨でしょう。
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:☁ くもり時々雨
-END:VEVENT
-BEGIN:VEVENT
 UID:masuipeo/forecast/ical/fukushima/20261208
-DESCRIPTION:天気はくもり時々雨、降水確率は80%、最高気温は14℃、最低気温は9℃でしょう。
+DESCRIPTION:天気は雨時々止むでしょう。
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:☁ くもり時々雨 14℃/9℃
+SUMMARY:☔ 雨時々止む
 END:VEVENT
 BEGIN:VEVENT
 UID:masuipeo/forecast/ical/fukushima/20261209
-DESCRIPTION:天気はくもり、降水確率は40%、最高気温は11℃、最低気温は5℃でしょう。
+DESCRIPTION:天気はくもり、降水確率は40%、最高気温は11℃、最低気温は4℃でしょう。
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:☁ くもり 11℃/5℃
+SUMMARY:☁ くもり 11℃/4℃
 END:VEVENT
 BEGIN:VEVENT
 UID:masuipeo/forecast/ical/fukushima/20261210
@@ -36,10 +29,10 @@ SUMMARY:☁ くもり一時雨 8℃/3℃
 END:VEVENT
 BEGIN:VEVENT
 UID:masuipeo/forecast/ical/fukushima/20261211
-DESCRIPTION:天気はくもり時々晴れ、降水確率は30%、最高気温は9℃、最低気温は3℃でしょう。
+DESCRIPTION:天気はくもり一時雨、降水確率は50%、最高気温は10℃、最低気温は3℃でしょう。
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:☀ くもり時々晴れ 9℃/3℃
+SUMMARY:☁ くもり一時雨 10℃/3℃
 END:VEVENT
 BEGIN:VEVENT
 UID:masuipeo/forecast/ical/fukushima/20261212
@@ -50,10 +43,17 @@ SUMMARY:☀ くもり時々晴れ 10℃/3℃
 END:VEVENT
 BEGIN:VEVENT
 UID:masuipeo/forecast/ical/fukushima/20261213
-DESCRIPTION:天気はくもり時々晴れ、降水確率は30%、最高気温は11℃、最低気温は2℃でしょう。
+DESCRIPTION:天気はくもり時々晴れ、降水確率は30%、最高気温は10℃、最低気温は2℃でしょう。
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:☀ くもり時々晴れ 11℃/2℃
+SUMMARY:☀ くもり時々晴れ 10℃/2℃
+END:VEVENT
+BEGIN:VEVENT
+UID:masuipeo/forecast/ical/fukushima/20261214
+DESCRIPTION:天気はくもり時々晴れ、降水確率は30%、最高気温は8℃、最低気温は2℃でしょう。
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:☀ くもり時々晴れ 8℃/2℃
 END:VEVENT
 BEGIN:VTIMEZONE
 TZID:Asia/Tokyo
@@ -64,4 +64,4 @@ TZOFFSETTO:+0900
 END:STANDARD
 END:VTIMEZONE
 END:VCALENDAR
-X-GENERATED:2026-12-06T16:47:01.240751
+X-GENERATED:2026-12-07T21:21:51.194518
