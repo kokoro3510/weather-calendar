@@ -7,53 +7,53 @@ X-WR-CALNAME:iCal週間天気予報(福島)
 X-WR-CALDESC:気象庁が配信する週間天気予報のiCalフォーマット
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:masuipeo/forecast/ical/fukushima/20261230
-DESCRIPTION:天気は晴れ時々くもりでしょう。
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:☀ 晴れ時々くもり
-END:VEVENT
-BEGIN:VEVENT
 UID:masuipeo/forecast/ical/fukushima/20261231
-DESCRIPTION:天気はくもり後一時雨、降水確率は50%、最高気温は9℃、最低気温は-2℃でしょう。
+DESCRIPTION:天気はくもり後雨か雪でしょう。
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:☁ くもり後一時雨 9℃/-2℃
+SUMMARY:☁ くもり後雨か雪
 END:VEVENT
 BEGIN:VEVENT
 UID:masuipeo/forecast/ical/fukushima/20270101
-DESCRIPTION:天気はくもり時々雨か雪、降水確率は70%、最高気温は9℃、最低気温は-1℃でしょう。
+DESCRIPTION:天気はくもり一時雨か雪、降水確率は70%、最高気温は8℃、最低気温は-3℃でしょう。
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:☁ くもり時々雨か雪 9℃/-1℃
+SUMMARY:☁ くもり一時雨か雪 8℃/-3℃
 END:VEVENT
 BEGIN:VEVENT
 UID:masuipeo/forecast/ical/fukushima/20270102
-DESCRIPTION:天気はくもり時々晴れ、降水確率は30%、最高気温は2℃、最低気温は-3℃でしょう。
+DESCRIPTION:天気はくもり時々晴れ、降水確率は30%、最高気温は2℃、最低気温は-2℃でしょう。
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:☀ くもり時々晴れ 2℃/-3℃
+SUMMARY:☀ くもり時々晴れ 2℃/-2℃
 END:VEVENT
 BEGIN:VEVENT
 UID:masuipeo/forecast/ical/fukushima/20270103
-DESCRIPTION:天気はくもり時々晴れ、降水確率は30%、最高気温は3℃、最低気温は-2℃でしょう。
+DESCRIPTION:天気は晴れ時々くもり、降水確率は30%、最高気温は2℃、最低気温は-3℃でしょう。
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:☀ くもり時々晴れ 3℃/-2℃
+SUMMARY:☀ 晴れ時々くもり 2℃/-3℃
 END:VEVENT
 BEGIN:VEVENT
 UID:masuipeo/forecast/ical/fukushima/20270104
-DESCRIPTION:天気はくもり時々晴れ、降水確率は30%、最高気温は6℃、最低気温は-1℃でしょう。
+DESCRIPTION:天気はくもり時々晴れ、降水確率は30%、最高気温は4℃、最低気温は-2℃でしょう。
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:☀ くもり時々晴れ 6℃/-1℃
+SUMMARY:☀ くもり時々晴れ 4℃/-2℃
 END:VEVENT
 BEGIN:VEVENT
 UID:masuipeo/forecast/ical/fukushima/20270105
-DESCRIPTION:天気はくもり時々晴れ、降水確率は30%、最高気温は4℃、最低気温は-1℃でしょう。
+DESCRIPTION:天気はくもり時々晴れ、降水確率は30%、最高気温は5℃、最低気温は-2℃でしょう。
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:☀ くもり時々晴れ 4℃/-1℃
+SUMMARY:☀ くもり時々晴れ 5℃/-2℃
+END:VEVENT
+BEGIN:VEVENT
+UID:masuipeo/forecast/ical/fukushima/20270106
+DESCRIPTION:天気はくもり時々晴れ、降水確率は30%、最高気温は4℃、最低気温は-2℃でしょう。
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:☀ くもり時々晴れ 4℃/-2℃
 END:VEVENT
 BEGIN:VTIMEZONE
 TZID:Asia/Tokyo
@@ -64,4 +64,4 @@ TZOFFSETTO:+0900
 END:STANDARD
 END:VTIMEZONE
 END:VCALENDAR
-X-GENERATED:2026-12-29T16:11:17.670113
+X-GENERATED:2026-12-30T15:54:16.749802
